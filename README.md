@@ -1,95 +1,29 @@
-# 👋 Hi, I'm Pravesh Yadav
+## Hi, I'm Pravesh
 
-### Aspiring AI Engineer | Full-Stack Developer | LLM-Powered Applications
+I'm doing my M.Tech in Computer Science at SRM, and I spend most of my time building LLM applications: retrieval, agents, and the backend plumbing that makes them usable.
 
-I'm a software developer focused on building practical AI-powered applications using Python, backend engineering, modern web technologies, and Large Language Models (LLMs).
+Right now I'm looking for **entry-level AI Engineer** roles (remote, hybrid, Delhi NCR or Bengaluru).
 
-- 🤖 Building **ResolveAI** — an AI-powered customer support and resolution agent.
-- 🧠 Learning applied AI engineering and LLM integration.
-- 💻 Building web applications with React, TypeScript, and REST APIs.
-- 🎓 Currently pursuing M.Tech in Computer Science.
-- 🎯 Interested in entry-level AI Engineer and Software Engineer opportunities.
+### What I've been building
 
----
+**[ResolveAI](https://github.com/praveshnexus/ai-support-agent)**: a customer support agent that answers from uploaded PDFs and cites the page it got the answer from. It uses function calling to look up orders, open tickets and escalate, and comes with an eval harness so I can tell whether a retrieval change actually helped.
+`Python` `FastAPI` `Gemini` `ChromaDB` `PostgreSQL` `React`
 
-## 🛠️ Tech Stack
+**[Parento](https://github.com/praveshnexus/parentov2)**: a parenting platform for parents, doctors and admins. It has a streaming AI assistant that knows each child's growth and vaccination history, plus appointments, a community feed and real-time notifications.
+`React` `TypeScript` `Node.js` `PostgreSQL` `Prisma` `Redis` `Claude API`
 
-### 🤖 AI & Backend Development
+**[NetReach](https://github.com/praveshnexus/ai-job-network)**: drafts personalised outreach messages for job hunting with GPT-4o-mini or Gemini, and tracks every conversation through a small state machine. Background jobs run on BullMQ.
+`TypeScript` `Node.js` `PostgreSQL` `BullMQ` `Redis`
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,express" alt="Python, FastAPI, Node.js, Express" />
-</p>
+**[3D T-Shirt Customizer](https://github.com/praveshnexus/3d-tshirt)**: design a T-shirt in 3D in the browser, with AI-generated prints. Built with Three.js and the MERN stack.
 
-- Python
-- FastAPI
-- REST APIs
-- LLM API integration
+### Tools I reach for
 
-### 🎨 Frontend Development
+**AI:** RAG, function calling / agents, embeddings, prompt engineering, Gemini / OpenAI / Claude APIs
+**Backend:** Python, FastAPI, Node.js, Express, PostgreSQL, Redis, ChromaDB
+**Frontend:** React, TypeScript, Tailwind
+**Shipping:** Docker, GitHub Actions, pytest, Linux
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,typescript,javascript,html,css,tailwind,vite" alt="React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Vite" />
-</p>
+### Reach me
 
-- React and TypeScript
-- JavaScript, HTML5, and CSS3
-- Tailwind CSS
-- Responsive UI development
-
-### 🗄️ Databases & Services
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,appwrite,firebase" alt="PostgreSQL, Appwrite, Firebase" />
-</p>
-
-- PostgreSQL
-- Appwrite and Firebase
-- Database integration
-
-### ⚙️ Developer Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Git, GitHub, VS Code, Postman" />
-</p>
-
-- Git and GitHub
-- Visual Studio Code
-- Postman
-
----
-
-## 🚀 Featured Project
-
-### ResolveAI — AI Customer Support & Resolution Agent
-
-Building an AI-powered customer support application that helps users get answers to their queries through an intelligent conversational interface.
-
-**Key development areas:**
-- Integrating LLMs into backend applications.
-- Building APIs using Python and FastAPI.
-- Connecting frontend interfaces with AI-powered backend services.
-- Handling user queries and generating contextual responses.
-- Developing maintainable AI application workflows.
-
-**Tech stack:** Python, FastAPI, React, TypeScript, and LLM APIs.
-
----
-
-## 🎯 Career Interests
-
-- Entry-Level AI Engineer / Applied AI Engineer
-- LLM Application Developer
-- Software Engineer
-- AI Engineering Intern
-
----
-
-## 📫 Connect With Me
-
-- 📧 **Email:** [ypravesh0007@gmail.com](mailto:ypravesh0007@gmail.com)
-- 🔗 **LinkedIn:** [Pravesh Yadav](https://www.linkedin.com/in/pravesh-yadav-a6536a207/)
-- 💻 **GitHub:** [(https://github.com/praveshnexus)]
-
----
-
-*Building software, learning applied AI, and turning ideas into working products.*
+[LinkedIn](https://www.linkedin.com/in/pravesh-yadav-a6536a207/) · ypravesh0007@gmail.com
